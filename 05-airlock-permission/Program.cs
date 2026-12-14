@@ -3,10 +3,7 @@ int oxygenPercent = 44;
 int pressure = 101;
 bool alarmActive = false;
 
-bool canOpenAirlock = false;
-
-if (hasSuit && oxygenPercent >= 30 && pressure >= 90 && pressure <= 110 && !alarmActive)
-    canOpenAirlock = true;
+bool canOpenAirlock = hasSuit && oxygenPercent >= 30 && pressure >= 90 && pressure <= 110 && !alarmActive;
 
 if (canOpenAirlock)
 {
