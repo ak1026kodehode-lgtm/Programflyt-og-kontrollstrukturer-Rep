@@ -1,4 +1,4 @@
-string signal = "Yellow";
+string signal = "AMBER";
 string output = "";
 
 switch (signal)
@@ -8,7 +8,7 @@ switch (signal)
     case "SCARLET":
         output = "Evacuate deck";
         break;
-    case "Amber":
+    case "AMBER":
     case "Yellow":
         output = "Prepare Crew";
         break;
