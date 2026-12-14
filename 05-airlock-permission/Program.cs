@@ -5,7 +5,7 @@ bool alarmActive = false;
 
 bool canOpenAirlock = false;
 
-if (hasSuit && oxygenPercent >= 30 && pressure > 90 && pressure < 110 && !alarmActive)
+if (hasSuit && oxygenPercent >= 30 && pressure >= 90 && pressure <= 110 && !alarmActive)
     canOpenAirlock = true;
 
 if (canOpenAirlock)
